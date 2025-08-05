@@ -17,5 +17,8 @@ type vendor_ntf_file, file_type;
 # nvmem
 type sysfs_nvmem, fs_type, sysfs_type;
 
+# Thermal
+type vendor_sysfs_virtual_temp, fs_type, sysfs_type;
+
 # Touchpanel
 type proc_touchpanel, fs_type, proc_type;

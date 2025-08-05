@@ -10,3 +10,4 @@ genfscon proc /sys/vm/vfs_cache_pressure u:object_r:proc_galaxian_tuning:s0
 genfscon proc /sys/kernel/sched_uclamp_util_min u:object_r:proc_galaxian_tuning:s0
 genfscon proc /sys/kernel/sched_uclamp_util_max u:object_r:proc_galaxian_tuning:s0
 genfscon proc /sys/kernel/sched_bore u:object_r:proc_galaxian_tuning:s0
+genfscon proc /shell-temp u:object_r:proc_simulated_temp:s0

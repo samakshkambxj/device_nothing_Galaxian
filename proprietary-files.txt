@@ -1256,6 +1256,13 @@ vendor/lib64/vendor.trustonic.tee@1.1.so
 vendor/etc/aac_richtap.config
 vendor/lib64/libaacvibrator.so
 
+# Thermal - SLTNTC
+system_ext/bin/sltntc
+system_ext/etc/init/sltntc.rc
+system_ext/etc/sltntc/sltntc.conf
+system_ext/etc/sltntc/sltntc_MT6878.conf
+vendor/etc/sltntc/sltntc.conf
+
 # Vibrator
 vendor/firmware/haptic_config.bin
 

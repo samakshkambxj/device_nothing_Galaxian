@@ -24,3 +24,17 @@ ro.camerax.extensions.enabled=true
 
 # RKPD
 remote_provisioning.hostname=remoteprovisioning.googleapis.com
+
+# SKU
+import /product/etc/product_${ro.boot.hardware.sku}.prop
+
+# Thermal
+persist.sys.sltntc.enable=1
+
+# Zram
+mm.zram.maintenance.first_delay_seconds=86400
+mm.zram.maintenance.periodic_delay_seconds=86400
+mmd.zram.comp_algorithm=lz4
+mmd.zram.enabled=true
+mmd.zram.size=25%
+mmd.zram.writeback.enabled=false

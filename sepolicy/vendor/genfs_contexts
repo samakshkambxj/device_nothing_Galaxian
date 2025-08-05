@@ -21,6 +21,9 @@ genfscon proc /sys/vm/min_free_kbytes         u:object_r:proc_watermark_boost_fa
 # nvmem
 genfscon sysfs /devices/platform/efuse@11f10000/mtk-devinfo0/nvmem    u:object_r:sysfs_nvmem:s0
 
+# Thermal
+genfscon sysfs /devices/virtual/virtual_temp/shell/data    u:object_r:vendor_sysfs_virtual_temp:s0
+
 # Touchpanel
 genfscon proc /touchpanel    u:object_r:proc_touchpanel:s0
 
