@@ -1,1 +1,4 @@
 type hal_ntcam_aidl_service, hal_service_type, service_manager_type;
+
+# NTCharge
+type vendor_hal_noth_charge_service, hal_service_type, protected_service, service_manager_type;

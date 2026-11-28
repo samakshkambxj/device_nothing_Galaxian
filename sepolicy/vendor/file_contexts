@@ -232,3 +232,6 @@
 /vendor/lib64/mt6878/libneuron_runtime.7.so                              u:object_r:same_process_hal_file:s0
 /vendor/lib64/mt6878/libneuron_runtime.so                                u:object_r:same_process_hal_file:s0
 /vendor/lib64/mt6878/libneuron_wrapper.so                                u:object_r:same_process_hal_file:s0
+
+# NT Charge
+/vendor/bin/hw/vendor\.noth\.hardware\.charge-service                 u:object_r:vendor_hal_charge_default_exec:s0

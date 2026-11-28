@@ -1,0 +1,21 @@
+type vendor_hal_charge_default, domain;
+type vendor_hal_charge_default_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(vendor_hal_charge_default)
+binder_use(vendor_hal_charge_default)
+hal_server_domain(vendor_hal_charge_default, vendor_hal_noth_charge)
+
+allow vendor_hal_charge_default kmsg_device:chr_file { read write getattr open };
+allow vendor_hal_charge_default sysfs_batteryinfo:dir { read open search };
+allow vendor_hal_charge_default sysfs_batteryinfo:file { getattr open read write };
+allow vendor_hal_charge_default sysfs_therm:dir { read open search };
+allow vendor_hal_charge_default sysfs_therm:file { read getattr open };
+allow vendor_hal_charge_default vendor_proc_charger:file { read getattr open };
+allow vendor_hal_charge_default proc_touchpanel:dir { open search };
+allow vendor_hal_charge_default proc_touchpanel:file { write getattr open };
+
+hal_attribute_service(vendor_hal_noth_charge, vendor_hal_noth_charge_service)
+binder_call(vendor_hal_noth_charge_client, vendor_hal_noth_charge_server)
+hal_client_domain(platform_app, vendor_hal_noth_charge)
+hal_client_domain(system_app, vendor_hal_noth_charge)
+hal_client_domain(system_server, vendor_hal_noth_charge)

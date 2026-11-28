@@ -997,6 +997,12 @@ vendor/etc/libnfc-tms_RF_GB1.conf:vendor/etc/libnfc-tms_RF_GB1.conf
 vendor/etc/libese-tms.conf:vendor/etc/libese-tms.conf
 vendor/etc/SEC_THN31_FW_VTP.txt.bin:vendor/etc/SEC_THN31_FW_VTP.txt.bin
 
+# NTCharge
+vendor/bin/hw/vendor.noth.hardware.charge-service
+vendor/etc/init/vendor.noth.hardware.charge-service.rc
+vendor/etc/vintf/manifest/vendor.noth.hardware.charge-service.xml
+vendor/lib64/vendor.noth.hardware.charge-V1-ndk.so
+
 # NTF
 vendor/bin/ntf-service
 vendor/etc/init/init.ntf.rc
