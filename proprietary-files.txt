@@ -1167,8 +1167,10 @@ vendor/lib64/libsensor_extension.so
 vendor/lib64/vendor.noth.hardware.sensor.sensor_extension-V1-ndk.so
 
 # Thermal
+vendor/bin/hw/android.hardware.thermal-service.mediatek
 vendor/bin/thermal_core
 vendor/etc/init/init.thermal_core.rc
+vendor/etc/init/thermal-mediatek.rc
 vendor/etc/thermal/disable_skin_control.conf
 vendor/etc/thermal/disable_thermal.conf
 vendor/etc/thermal/disable_thermal_temp.conf
@@ -1190,6 +1192,9 @@ vendor/etc/thermal/thermal_policy_12.conf
 vendor/etc/thermal/thermal_policy_13.conf
 vendor/etc/thermal/thermal_policy_14.conf
 vendor/etc/thermal/thermal_policy_15.conf
+vendor/etc/vintf/manifest/thermal-mediatek.xml
+vendor/lib64/hw/thermal_hal.so
+vendor/lib64/libifcutils_mtk.so
 
 # Tether Offload
 vendor/bin/hw/tetheroffloadservice
